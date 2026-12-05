@@ -1,4 +1,6 @@
 GIT_BRANCH = main
+# new files the site build creates
+GIT_ADD = docs
 include $(INI_HOME)/common.mk
 
 export ABS_DIR = ./abstracts
@@ -122,3 +124,8 @@ $(PROP_DIR)/prop.docx: $(PROP_DIR)/prop.md
 
 $(PROP_DIR)/palgrave.docx: $(PROP_DIR)/palgrave.md
 	pandoc -o $@ -f markdown -t docx $^
+
+# GitHub Pages site (TOC, abstracts, bios and photos only) is built into docs/
+# by the builder shared with JustifyingTheState; settings in site/site.toml.
+site: FORCE
+	./site.py

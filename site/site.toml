@@ -1,0 +1,55 @@
+# Site settings for this book, read by the shared site builder
+# (JustifyingTheState/bin/site.py, symlinked here as site.py).
+# Credits are HTML.  A credit with a `commons` file name gets a
+# 'Public domain, via Wikimedia Commons' link.
+
+title = "Questioning the State"
+edited_by = "Edited by Gene Callahan &amp; Leye Komolafe"
+description = "an edited volume on challenges to the authority of the state."
+kicker = "An edited volume in political philosophy"
+# DRAFT front-page blurb: for the editors to revise.
+lede = '''
+Can the state be justified at all? Ten scholars examine thinkers who have
+questioned, limited or rejected the authority of the state, from Dooyeweerd,
+Arendt and Fanon to Rothbard, Nozick, Wolff, Foucault, Derrida and Althusser,
+along with a critique of Huemer's case against political authority.'''
+fonts = "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
+# intro.md is still the call for papers, so don't publish it as an abstract
+intro_abstract = false
+
+[[editors]]
+slug = "callahan"
+name = "Gene Callahan"
+affil = "New York University"
+
+[[editors]]
+slug = "komolafe"
+name = "Leye Komolafe"
+affil = "University of South Carolina"
+
+# front-page art (site/images/)
+[hero]
+image = "babel.jpg"
+alt = '''
+Bruegel's Tower of Babel: a vast, unfinished tower spiralling up over a
+harbour town, its upper storeys reaching into the clouds'''
+credit = "Pieter Bruegel the Elder, <em>The Tower of Babel</em>, 1563, Kunsthistorisches Museum, Vienna."
+commons = "Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg"
+
+# credit for the default abstract banner (the image is set in style.css)
+[abstract_banner]
+credit = "Ambrogio Lorenzetti, <em>Allegory and Effects of Bad Government</em>, 1338&ndash;39, Palazzo Pubblico, Siena."
+commons = "Ambrogio_Lorenzetti_-_Bad_Government_and_the_Effects_of_Bad_Government_on_the_City_Life_-_WGA13499.jpg"
+
+# credit for the bio-page banner (the image is set in style.css)
+[bio_banner]
+credit = "Pieter Bruegel the Elder, <em>The Little Tower of Babel</em>, c. 1563&ndash;68, Museum Boijmans Van Beuningen, Rotterdam."
+commons = "Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Rotterdam)_-_Google_Art_Project_-_edited.jpg"
+
+# Per-chapter abstract banners: site/images/abstracts/<slug>.jpg, with the
+# vertical focal point of the crop, e.g.
+#   [banners.vandewall]
+#   focus = "40%"
+#   credit = "Painter, <em>Title</em>, date, collection."
+#   commons = "File_name_on_Wikimedia_Commons.jpg"
+# A chapter not listed here uses the default abstract banner.

@@ -1,9 +1,7 @@
 # Hannah Arendt: When the State is Unjustified
 
-Nataliia Reva
-
-Visiting Postdoctoral Researcher, UTFPR, Curitiba, Brazil.
-
+Nataliia Reva  
+Visiting Postdoctoral Researcher, UTFPR, Curitiba, Brazil  
 Honorary Visiting Fellow, ARU, Cambridge, UK
 
 This chapter reconstructs, from Hannah Arendt's political thought, the conditions under which a state becomes
