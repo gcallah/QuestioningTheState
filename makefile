@@ -49,8 +49,11 @@ abstracts: $(PUB_DIR)/abstracts.docx
 $(PUB_DIR)/abstracts.docx: $(TMP_DIR)/abstracts.md | $(PUB_DIR)
 	pandoc -o $@ -f markdown -t docx $^
 
-$(TMP_DIR)/abstracts.md: $(ABS_DIR)/*.md | $(TMP_DIR)
-	cat $^ > $@
+# abstracts go in chapter order (order.txt); chapters without one are skipped:
+$(TMP_DIR)/abstracts.md: $(ABS_DIR)/*.md $(ORDER_FILE) | $(TMP_DIR)
+	for n in $$(cat $(ORDER_FILE)); do \
+	    f=$(ABS_DIR)/$$n.md; if [ -f $$f ]; then cat $$f; echo; fi; \
+	done > $@
 
 addresses: $(PUB_DIR)/addresses.docx
 
