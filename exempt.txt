@@ -1,0 +1,8 @@
+# Authors who don't need some part of the submission package.
+# Format: author_key  part [part ...]
+# A part is a directory name: abstracts addresses bios chapters keywords
+# permissions images.  Text after '#' is ignored.
+
+# The editors write the introduction rather than a chapter of their own:
+callahan   chapters abstracts keywords
+komolafe   chapters abstracts keywords
