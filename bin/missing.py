@@ -57,13 +57,10 @@ def check(authors: list, exempt: dict, dir_to_check: str, ext: str):
 
     missing = 0
     for author in authors:
-        if author in found:
+        if author in found or part in exempt.get(author, ()):
             continue
-        if part in exempt.get(author, ()):
-            print(f'{author} is exempt from {dir_to_check}')
-        else:
-            missing += 1
-            print(f'{author} is missing in {dir_to_check}')
+        missing += 1
+        print(f'{author} is missing in {dir_to_check}')
     if missing == 0:
         print(f'All accounted for in {dir_to_check}, captain!')
     print('\n===================\n')
