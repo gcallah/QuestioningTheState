@@ -19,7 +19,7 @@ export ARCH_FILE = $(ARCH_DIR)/$(ARCH_NAME).zip
 export ARCH_PROG = zip
 export AUTHOR_FILE = authors.txt
 export EXEMPT_FILE = exempt.txt
-export MISSING_PROG = $(BIN_DIR)/missing.py --exempt $(EXEMPT_FILE)
+export MISSING_PROG = ./missing.py --exempt $(EXEMPT_FILE)
 export ORDER_FILE = order.txt
 export IMG_DIR = ./images
 
