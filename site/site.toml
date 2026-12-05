@@ -47,9 +47,55 @@ credit = "Pieter Bruegel the Elder, <em>The Little Tower of Babel</em>, c. 1563&
 commons = "Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Rotterdam)_-_Google_Art_Project_-_edited.jpg"
 
 # Per-chapter abstract banners: site/images/abstracts/<slug>.jpg, with the
-# vertical focal point of the crop, e.g.
-#   [banners.vandewall]
-#   focus = "40%"
-#   credit = "Painter, <em>Title</em>, date, collection."
-#   commons = "File_name_on_Wikimedia_Commons.jpg"
-# A chapter not listed here uses the default abstract banner.
+# vertical focal point of the crop.  A chapter not listed here uses the
+# default abstract banner.  All images public domain, via Wikimedia Commons.
+
+[banners.vandewall]
+focus = "75%"
+credit = "Emanuel de Witte, <em>Interior of the Oude Kerk, Delft</em>, 1680, Art Institute of Chicago."
+commons = "Emanuel_de_Witte_-_Interior_of_the_Oude_Kerk,_Delft_-_1941.1038_-_Art_Institute_of_Chicago.jpg"
+
+[banners.reva]
+focus = "55%"
+credit = "Francisco de Goya, <em>The Third of May 1808</em>, 1814, Museo del Prado, Madrid."
+commons = "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg"
+
+[banners.christmas]
+focus = "35%"
+credit = "Quentin Matsys, <em>The Moneylender and his Wife</em>, 1514, Mus&eacute;e du Louvre, Paris."
+commons = "Quinten_Massijs_(I)_-_The_Moneylender_and_his_Wife_-_WGA14281.jpg"
+
+[banners.liz]
+focus = "60%"
+credit = "January Suchodolski, <em>Battle for Palm Tree Hill</em>, Saint-Domingue (Haiti), 1845."
+commons = "Battle_for_Palm_Tree_Hill.jpg"
+
+[banners.garrard]
+focus = "40%"
+credit = "Ambrosius Holbein, <em>The Island of Utopia</em>, woodcut for Thomas More&rsquo;s <em>Utopia</em>, 1518, Folger Shakespeare Library."
+commons = "Utopia_Woodcut_(Holbein,_1518).jpg"
+
+[banners.coyne]
+focus = "40%"
+credit = "Anne-Louis Girodet after Jacques-Louis David, <em>The Oath of the Horatii</em>, 1786."
+commons = "Jacques-Louis_David_-_Oath_of_the_Horatii_-_Google_Art_Project.jpg"
+
+[banners.lehto]
+focus = "75%"
+credit = "Plan of the Panopticon, from <em>The Works of Jeremy Bentham</em>, vol. IV, 1843."
+commons = "Panopticon.jpg"
+
+[banners.hofmann]
+focus = "60%"
+credit = "John Trumbull, <em>Declaration of Independence</em>, 1819, United States Capitol, Washington."
+commons = "Declaration_of_Independence_(1819),_by_John_Trumbull.jpg"
+
+[banners.ozturk]
+focus = "45%"
+credit = "Adolph Menzel, <em>The Iron Rolling Mill</em>, 1872&ndash;75, Alte Nationalgalerie, Berlin."
+commons = "Adolph_Menzel_-_Eisenwalzwerk_-_Google_Art_Project.jpg"
+
+[banners.pereplyotchik]
+focus = "45%"
+credit = "Th&eacute;odore G&eacute;ricault, <em>The Raft of the Medusa</em>, 1818&ndash;19, Mus&eacute;e du Louvre, Paris."
+commons = "Jean_Louis_Théodore_Géricault_003.jpg"
