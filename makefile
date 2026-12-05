@@ -40,7 +40,7 @@ $(ARCH_FILE): FORCE | $(ARCH_DIR)
 parts: abstracts addresses all_chaps bios keywords permissions toc
 
 keywords: FORCE
-	$(BIN_DIR)/add_keyword_info.py
+	./add_keyword_info.py
 
 $(PUB_DIR)/toc.docx: toc.md | $(PUB_DIR)
 	pandoc -o $@ -f markdown -t docx $^
@@ -78,7 +78,7 @@ $(PDF_DIR)/%.pdf: $(CHAP_DIR)/%.docx | $(PDF_DIR)
 		pandoc $< -o $@ --pdf-engine=xelatex
 
 all_chaps: $(CHAP_FILES:$(CHAP_DIR)/%.docx=$(PDF_DIR)/%.pdf)
-	$(BIN_DIR)/add_chap_no.py
+	./add_chap_no.py
 	mkdir -p $(PUB_DIR)
 	cp $(CHAP_DIR)/*.docx $(PUB_DIR)
 
