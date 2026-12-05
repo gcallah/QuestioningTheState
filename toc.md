@@ -7,7 +7,7 @@ Edited by Gene Callahan and Leye Komolafe
 
 1. [Introduction](intro.md),
 [Gene Callahan](bios/callahan.md) and [Leye Komolafe](bios/komolafe.md)
-1. [Herman Dooyeweerd: Divine Limits to Political Sovereignty](abstracts/vandewall.md),
+1. [Herman Dooyeweerd: Divine limits to political sovereignty](abstracts/vandewall.md),
 [Ben Van de Wall](bios/vandewall.md),
 National Research University Higher School of Economics
 1. [Hannah Arendt: When the State is Unjustified](abstracts/reva.md),
@@ -22,7 +22,7 @@ National Research University Higher School of Economics
 [Steve Coyne](bios/coyne.md), University of Toronto
 1. [Michel Foucault: From Sovereignty to Governmentality](abstracts/lehto.md),
 [Otto Lehto](bios/lehto.md), New York University
-1. [Legitimacy Remains to Come: Jacques Derrida and the Abyss of the State](abstracts/hofmann.md),
+1. [Legitimacy remains to come: Jacques Derrida and the Abyss of the State](abstracts/hofmann.md),
 [Nils Hofmann](bios/hofmann.md), University of Vienna
 1. [Beyond Coercion and Ideology: Rethinking Althusser's State Theory](abstracts/ozturk.md),
 [Özhan Öztürk](bios/ozturk.md), Eötvös Loránd University
