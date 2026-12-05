@@ -1,4 +1,4 @@
-# Justifying the State
+# Questioning the State
 
 - [Call for Papers](call.md)
 - [Table of Contents](toc.md)

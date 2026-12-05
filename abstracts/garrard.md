@@ -1,4 +1,6 @@
-# Robert Nozick's Ultra-Minimal State
+# The Unbearable Lightness of Robert Nozick’s State
+
+Graeme Garrard, Cardiff University
 
 One of the intellectual sensations of the 1970s in moral and political philosophy was the publication in 1974 of Robert
 Nozick's book Anarchy, State and Utopia.  It was partly written as a refutation of another sensation that shortly

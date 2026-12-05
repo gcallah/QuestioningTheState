@@ -1,7 +1,6 @@
 # Beyond Coercion and Ideology: Rethinking Althusser's State Theory
 
-
-Özhan Öztür
+Özhan Öztürk
 
 This paper will explore the layers of Louis Althusser's critique of the state, focusing on its dual dimensions: the
 economic-coercive and the ideological-non-coercive. Althusser's theory occupies a crucial middle ground within Western

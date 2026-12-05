@@ -1,4 +1,4 @@
-# On Some Libertarian Intuition Pumps
+# Intuition Pumps and the Privatization of Authority
 
 David Pereplyotchik
 

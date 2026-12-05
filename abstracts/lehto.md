@@ -1,8 +1,6 @@
-# Michel Foucault on Power Relations and Governmentalities
+# Michel Foucault: From Sovereignty to Governmentality
 
 Otto Lehto
-
-**Keywords**: Foucault, power, governmentality, discipline, biopolitics
 
 Foucault saw power as dispersed across the whole society and deeply entangled in diverse
 social networks, discourses, beliefs, and practices. This view challenges hierarchical and concentrated

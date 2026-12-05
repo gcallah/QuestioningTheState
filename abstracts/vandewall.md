@@ -1,4 +1,4 @@
-# Dooyeweerd: There is No Secular Justification for the State
+# Herman Dooyeweerd: Divine Limits to Political Sovereignty
 
 Ben Van de Wall, National Research University Higher School of Economics
 

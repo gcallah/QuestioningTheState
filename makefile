@@ -13,64 +13,72 @@ export PROP_DIR = ./proposal
 export PUB_DIR = ./submission
 export STRUCT_DIR = ./structure
 export TMP_DIR = ./tmp
-export ARCH_NAME = JustifyingTheState
+export ARCH_NAME = QuestioningTheState
 export ARCH_DIR = ./archive
 export ARCH_FILE = $(ARCH_DIR)/$(ARCH_NAME).zip
 export ARCH_PROG = zip
 export AUTHOR_FILE = authors.txt
-export MISSING_PROG = ./missing.py
+export MISSING_PROG = $(BIN_DIR)/missing.py
+export ORDER_FILE = order.txt
+export IMG_DIR = ./images
 
 FORCE:
+
+# output directories the build writes into:
+$(PUB_DIR) $(TMP_DIR) $(PDF_DIR) $(ARCH_DIR):
+	mkdir -p $@
 
 prod: parts
 
 archive: $(ARCH_FILE)
 
-$(ARCH_FILE): FORCE
+$(ARCH_FILE): FORCE | $(ARCH_DIR)
+	rm -f $@
 	$(ARCH_PROG) -r $(ARCH_FILE) $(PUB_DIR)/*
 
 parts: abstracts addresses all_chaps bios keywords permissions toc
 
 keywords: FORCE
-	./add_keyword_info.py
+	$(BIN_DIR)/add_keyword_info.py
 
-$(PUB_DIR)/toc.docx: toc.md
+$(PUB_DIR)/toc.docx: toc.md | $(PUB_DIR)
 	pandoc -o $@ -f markdown -t docx $^
 
 abstracts: $(PUB_DIR)/abstracts.docx
 
-$(PUB_DIR)/abstracts.docx: $(TMP_DIR)/abstracts.md
+$(PUB_DIR)/abstracts.docx: $(TMP_DIR)/abstracts.md | $(PUB_DIR)
 	pandoc -o $@ -f markdown -t docx $^
 
-$(TMP_DIR)/abstracts.md: $(ABS_DIR)/*.md
+$(TMP_DIR)/abstracts.md: $(ABS_DIR)/*.md | $(TMP_DIR)
 	cat $^ > $@
 
 addresses: $(PUB_DIR)/addresses.docx
 
-$(PUB_DIR)/addresses.docx: $(TMP_DIR)/addresses.md
+$(PUB_DIR)/addresses.docx: $(TMP_DIR)/addresses.md | $(PUB_DIR)
 	pandoc -o $@ -f markdown -t docx $^
 
-$(TMP_DIR)/addresses.md: $(ADDR_DIR)/*.md
+$(TMP_DIR)/addresses.md: $(ADDR_DIR)/*.md | $(TMP_DIR)
 	cat $^ > $@
 
 bios: $(PUB_DIR)/bios.docx
 
-$(PUB_DIR)/bios.docx: $(TMP_DIR)/bios.md
+$(PUB_DIR)/bios.docx: $(TMP_DIR)/bios.md | $(PUB_DIR)
 	pandoc -o $@ -f markdown -t docx $^
 
-$(TMP_DIR)/bios.md: $(BIO_DIR)/*.md
+$(TMP_DIR)/bios.md: $(BIO_DIR)/*.md | $(TMP_DIR)
 	cat $^ > $@
 
 CHAP_FILES := $(wildcard $(CHAP_DIR)/*.docx)
 
-$(PDF_DIR)/%.pdf: $(CHAP_DIR)/%.docx
+$(PDF_DIR)/%.pdf: $(CHAP_DIR)/%.docx | $(PDF_DIR)
 		pandoc $< -o $@ --pdf-engine=xelatex
 
 all_chaps: $(CHAP_FILES:$(CHAP_DIR)/%.docx=$(PDF_DIR)/%.pdf)
-	./add_chap_no.py
+	$(BIN_DIR)/add_chap_no.py
+	mkdir -p $(PUB_DIR)
 	cp $(CHAP_DIR)/*.docx $(PUB_DIR)
 
-permissions: FORCE
+permissions: FORCE | $(PUB_DIR)
 	cp $(PERM_DIR)/*.pdf $(PUB_DIR)
 
 toc: $(PUB_DIR)/toc.docx
@@ -95,6 +103,10 @@ missing_keywords: FORCE
 
 missing_perms: FORCE
 	$(MISSING_PROG) $(AUTHOR_FILE) $(PERM_DIR) pdf
+
+# Author photos are optional, so this isn't part of whats_missing:
+missing_images: FORCE
+	$(MISSING_PROG) $(AUTHOR_FILE) $(IMG_DIR) jpg
 
 # Proposal related targets
 prop_parts: abstracts bios toc proposal

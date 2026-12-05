@@ -1,6 +1,6 @@
 # Hannah Arendt: When the State is Unjustified
 
-Dr Nataliia Reva
+Nataliia Reva
 
 Visiting Postdoctoral Researcher, UTFPR, Curitiba, Brazil.
 

@@ -6,3 +6,7 @@ Obafemi Awolowo University and an M.A. from the University of Ibadan. He has ser
 University of Ibadan and taught at Dominican University, Ibadan. His articles have appeared in *Thought and Practice* and
 the *Journal of Contemporary African Philosophy*. He also serves as a reviewer for academic journals in philosophy and
 African studies.
+
+
+***********
+

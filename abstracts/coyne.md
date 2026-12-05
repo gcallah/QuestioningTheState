@@ -1,6 +1,6 @@
-# Robert Paul Wolff's Autonomy Thesis of Anarchism
+# Wolff on Authority and the Two-Stage Structure of Deliberation
 
-Steven Coyne
+Steve Coyne
 
 Though Wolff's characterization of (legitimate) authority helped to inspire the modern characterization of authority in
 terms of exclusionary and content-independent reasons, I will argue that his actual objection to authority is not fully

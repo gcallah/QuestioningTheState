@@ -1,4 +1,4 @@
-# Legitimacy remains to come: Jacques Derrida and the Abyss of the State 
+# Legitimacy Remains to Come: Jacques Derrida and the Abyss of the State
 
 Nils Hofmann, University of Vienna
 
@@ -14,7 +14,7 @@ classical conceptions of sovereignty.
 First, I examine Derrida’s appropriation of Heidegger’s concept of the abyss in
 order to demonstrate that the constitutive power underlying the founding of the
 state cannot itself be grounded in any ultimate signifier, such as popular
-sovereignty or (natural) law,
+sovereignty or (natural) law.
 
 Second, I trace how Derrida’s political writings develop the argument that
 states necessarily presuppose the violent distinction from the other. Such
