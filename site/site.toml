@@ -6,6 +6,7 @@
 title = "Questioning the State"
 edited_by = "Edited by Gene Callahan &amp; Leye Komolafe"
 description = "an edited volume on challenges to the authority of the state."
+url = "https://gcallah.github.io/QuestioningTheState/"
 kicker = "An edited volume in political philosophy"
 # DRAFT front-page blurb: for the editors to revise.
 lede = '''
@@ -35,6 +36,12 @@ Bruegel's Tower of Babel: a vast, unfinished tower spiralling up over a
 harbour town, its upper storeys reaching into the clouds'''
 credit = "Pieter Bruegel the Elder, <em>The Tower of Babel</em>, 1563, Kunsthistorisches Museum, Vienna."
 commons = "Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg"
+
+# share card for links (Open Graph): site/images/og.jpg, 1200x630,
+# a crop of the hero painting with the title
+[og]
+image = "og.jpg"
+alt = "Questioning the State, edited by Gene Callahan and Leye Komolafe, over Bruegel's Tower of Babel"
 
 # credit for the default abstract banner (the image is set in style.css)
 [abstract_banner]
