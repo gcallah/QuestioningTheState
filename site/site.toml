@@ -15,8 +15,8 @@ questioned, limited or rejected the authority of the state, from Dooyeweerd,
 Arendt and Fanon to Rothbard, Nozick, Wolff, Foucault, Derrida and Althusser,
 along with a critique of Huemer's case against political authority.'''
 fonts = "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
-# intro.md is still the call for papers, so don't publish it as an abstract
-intro_abstract = false
+# publish abstracts/intro.md as the introduction's abstract
+intro_abstract = true
 
 [[editors]]
 slug = "callahan"
