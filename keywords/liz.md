@@ -1,1 +1,1 @@
-violence, decolonization, depersonalization, dehumanization, racialization, racism, humanism
+violence, decolonization, depersonalization, dehumanization, racialization, racism
