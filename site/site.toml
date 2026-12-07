@@ -14,6 +14,8 @@ Can the state be justified at all? Ten scholars examine thinkers who have
 questioned, limited or rejected the authority of the state, from Dooyeweerd,
 Arendt and Fanon to Rothbard, Nozick, Wolff, Foucault, Derrida and Althusser,
 along with a critique of Huemer's case against political authority.'''
+# front-page line linking related sites (HTML)
+related = 'Companion volume: <a href="https://gcallah.github.io/JustifyingTheState/"><em>Justifying the State</em></a>'
 fonts = "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
 # publish abstracts/intro.md as the introduction's abstract
 intro_abstract = true
