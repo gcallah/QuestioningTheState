@@ -29,14 +29,16 @@ export IMG_DIR = ./images
 FORCE:
 
 # output directories the build writes into:
-$(PUB_DIR) $(TMP_DIR) $(PDF_DIR) $(ARCH_DIR):
+$(PUB_DIR) $(TMP_DIR) $(PDF_DIR):
 	mkdir -p $@
 
 prod: parts
 
 archive: $(ARCH_FILE)
 
-$(ARCH_FILE): FORCE | $(ARCH_DIR)
+# (not an order-only $(ARCH_DIR): make reads ./archive as the archive target)
+$(ARCH_FILE): FORCE
+	mkdir -p $(ARCH_DIR)
 	rm -f $@
 	$(ARCH_PROG) -r $(ARCH_FILE) $(PUB_DIR)/*
 
