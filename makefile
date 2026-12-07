@@ -114,7 +114,9 @@ missing_perms: FORCE
 missing_images: FORCE
 	$(MISSING_PROG) $(AUTHOR_FILE) $(IMG_DIR) jpg
 
-# Proposal related targets
+# Proposal related targets: OBSOLETE, of no concern.  The proposal phase
+# is long over (prop.md no longer exists, so `make proposal` fails);
+# kept only for reference.
 prop_parts: abstracts bios toc proposal
 
 proposal: $(PROP_DIR)/prop.docx $(PROP_DIR)/palgrave.docx
