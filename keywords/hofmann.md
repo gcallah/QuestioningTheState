@@ -1,1 +1,1 @@
-deconstruction, founding violence, justice, legitimacy, philosophy of law, state sovereignty
+Deconstruction, Founding violence, Justice, Legitimacy, Philosophy of law, State sovereignty

@@ -1,1 +1,1 @@
-Foucault, power, governmentality, discipline, biopolitics, sovereignty
+Foucault, Power, Governmentality, Discipline, Biopolitics, Sovereignty

@@ -1,1 +1,1 @@
-anarcho-capitalism, political legitimacy, political authority, private policing, moral intuitions, thought experiments
+Anarcho-capitalism, Political legitimacy, Political authority, Private policing, Moral intuitions, Thought experiments

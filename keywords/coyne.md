@@ -1,1 +1,1 @@
-authority, legitimacy, legal obligation, reasons, anarchism, Robert Paul Wolff
+Authority, Legitimacy, Legal obligation, Reasons, Anarchism, Robert Paul Wolff

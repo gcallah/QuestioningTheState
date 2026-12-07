@@ -1,1 +1,1 @@
-Louis Althusser, ideological state apparatuses, interpellation, social reproduction, structural marxism
+Louis Althusser, Ideological state apparatuses, Interpellation, Social reproduction, Structural Marxism

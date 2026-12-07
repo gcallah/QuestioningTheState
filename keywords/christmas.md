@@ -1,1 +1,1 @@
-Rothbard, state, rights, liberty, property, anarchism
+Rothbard, State, Rights, Liberty, Property, Anarchism

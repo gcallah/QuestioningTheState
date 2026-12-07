@@ -1,1 +1,1 @@
-Robert Nozick, John Rawls, libertarianism, anarchism, minimal state
+Robert Nozick, John Rawls, Libertarianism, Anarchism, Minimal state

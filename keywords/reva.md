@@ -1,1 +1,1 @@
-Hannah Arendt, human spontaneity, state legitimacy, political power, political responsibility, rightlessness
+Hannah Arendt, Human spontaneity, State legitimacy, Political power, Political responsibility, Rightlessness
