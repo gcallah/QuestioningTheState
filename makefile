@@ -77,8 +77,8 @@ $(PUB_DIR)/bios.docx: $(TMP_DIR)/bios.md | $(PUB_DIR)
 $(TMP_DIR)/bios.md: $(BIO_DIR)/*.md | $(TMP_DIR)
 	cat $^ > $@
 
-# Chapters go into the submission as '<Author>-Chap <n>.docx', with a
-# PDF of each chapter as '<Author>-Chap <n>.pdf'; consent forms go in their own
+# Chapters go into submission/chapters_word as '<Author>-Chap <n>.docx', with a
+# PDF of each in submission/chapters_pdf; consent forms go in their own
 # folder (Palgrave Manuscript Guidelines).  See package_chaps.py.
 all_chaps: FORCE | $(PUB_DIR)
 	BOOK_NAME=$(ARCH_NAME) ./package_chaps.py
