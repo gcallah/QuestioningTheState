@@ -9,6 +9,7 @@ scholarship from Fundação Araucária in Brazil and enrolled as a Visiting Rese
 do Paraná in Curitiba. Currently, she is an Honorary Visiting Fellow at Anglia Ruskin University (UK). Nataliia works on
 the Phenomenology of War and is also interested in related concepts, including evil, violence, justice, and peace. 
 
+[Visit her person web site](https://philosophyofwar.com/about/).
 
 ***********
 
