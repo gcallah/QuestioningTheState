@@ -143,3 +143,8 @@ $(PROP_DIR)/palgrave.docx: $(PROP_DIR)/palgrave.md
 # by the builder shared with JustifyingTheState; settings in site/site.toml.
 site: FORCE
 	./site.py
+
+# rebuild the site, then commit and push it (common.mk's `github`)
+# so GitHub Pages serves it:
+publish: site
+	$(MAKE) github
