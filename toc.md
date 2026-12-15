@@ -8,7 +8,7 @@ Edited by Gene Callahan and Leye Komolafe
 1. [Introduction](intro.md),
 [Gene Callahan](bios/callahan.md), New York University, and
 [Leye Komolafe](bios/komolafe.md), University of South Carolina
-1. [Herman Dooyeweerd: Divine limits to political sovereignty](abstracts/vandewall.md),
+1. [Herman Dooyeweerd: Divine Limits to Political Sovereignty](abstracts/vandewall.md),
 [Ben Van de Wall](bios/vandewall.md),
 National Research University Higher School of Economics
 1. [Hannah Arendt: When the State is Unjustified](abstracts/reva.md),
